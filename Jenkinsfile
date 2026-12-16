@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running test.py...'
-                bat 'C:\Users\Indian\AppData\Local\Programs\Python\Python312\python.exe'
+                bat 'C:\\Users\\Indian\\AppData\\Local\\Programs\\Python\\Python312\\python.exe'
             }
         }
 
